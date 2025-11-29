@@ -21,10 +21,22 @@ This project is a data pipeline that processes real-time financial text streams 
 ## Demo Video crypto_producer.py
 
 
+
+https://github.com/user-attachments/assets/1439344f-2863-4588-81d8-fdcb32943186
+
+
+https://github.com/user-attachments/assets/1525c989-709e-414e-a52e-cf88ded23413
+
+
+
 ## Demo Video wikimedia_producer.py
 
 
-## Demo Video opensearch_consumer.py
+https://github.com/user-attachments/assets/5315b41e-9342-4edd-8d3e-43bc0cec6629
+
+
+https://github.com/user-attachments/assets/731c19bb-f6dd-43cc-9c2f-acf141dd9ea0
+
 
 
 
