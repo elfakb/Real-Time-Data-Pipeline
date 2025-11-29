@@ -1,0 +1,5 @@
+kafka-python-ng
+requests
+opensearch-py
+yfinance
+sseclient-py

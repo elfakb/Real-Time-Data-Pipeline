@@ -1,0 +1,43 @@
+# Real-Time Quant Data Engineering Pipeline
+
+![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-black?style=for-the-badge&logo=apachekafka)
+![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker)
+
+This project is a data pipeline that processes real-time financial text streams using **Kafka** and **Docker**.
+
+---
+
+## 🏗 Architecture
+
+
+1.  **Ingestion:** Python scripts fetch live data from **Yahoo Finance** and **Wikimedia**.
+2.  **Streaming:** **Apache Kafka** h the data flow reliably.
+3.  **Storage:** **OpenSearch** saves the data without duplicates .
+
+---
+
+
+## Demo Video crypto_producer.py
+
+
+## Demo Video wikimedia_producer.py
+
+
+## Demo Video opensearch_consumer.py
+
+
+
+---
+
+## Project Structure
+
+- `producers/`
+  - `crypto_producer.py`: Fetches BTC prices & calculates Arbitrage opportunities.
+  - `wikimedia_producer.py`: Handles high-throughput data with Gzip compression.
+- `consumers/`
+  - `opensearch_consumer.py`: Saves data to database securely.
+- `docker-compose.yml`: Sets up Kafka, Zookeeper, and OpenSearch 
+
+---
+
